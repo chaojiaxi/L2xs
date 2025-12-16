@@ -360,14 +360,13 @@
 <!-- panels:end -->
 
 
+---
+### python技术
+---
 
 <!-- panels:start -->
 
 <!-- div:left-panel -->
-
----
-### python技术
----
 
 - [python爬取新浪微博用户信息](https://github.com/dataabc/weiboSpider)
 - [有趣的python爬虫例子](https://github.com/shengqiangzhang/examples-of-web-crawlers)
@@ -386,14 +385,13 @@
 - [新版B站粉丝牌助手](https://github.com/XiaoMiku01/fansMedalHelper)
 - [GitHub有趣、入门级开源项目](https://github.com/521xueweihan/HelloGitHub)
 - [HelloGitHub](https://hellogithub.com/)
-
-
-<!-- div:right-panel -->
-
 - [Douyin_TikTok_Download_API 开箱即用抖音数据爬取工具](https://github.com/Evil0ctal/Douyin_TikTok_Download_API)
 - [Linux命令大全搜索工具](https://github.com/jaywcjlove/linux-command)
 - [爬取二手房数据](https://www.52pojie.cn/thread-1674991-1-1.html)
 - [python抖音上百万播放量的微信对话视频](https://www.52pojie.cn/thread-1732372-1-1.html)
+
+<!-- div:right-panel -->
+
 - [在线微信聊天生成器](https://www.52pojie.cn/thread-1716903-1-1.html)
 - [各种免费API收集](https://github.com/fangzesheng/free-api)
 - [lxSpider爬虫案例合集](https://github.com/lixi5338619/lxSpider)
@@ -524,12 +522,12 @@
 - [v2ex](https://www.v2ex.com/)
 - [segmentfault](https://segmentfault.com/)
 - [Node.js 中文社区](https://cnodejs.org/)
+- [W3Cplus](https://www.jstips.co/)
+- [印记中文](https://docschina.org/)
 
 <!-- div:right-panel -->
 
 - [JS 技术的网站](https://www.jstips.co/)
-- [W3Cplus](https://www.jstips.co/)
-- [印记中文](https://docschina.org/)
 - [ZDZN 导航](https://doc.zdzn.net/)
 - [Ruby China](https://ruby-china.org/)
 - [nodejs技术社区](https://cnodejs.org/)
@@ -700,10 +698,10 @@
 ### 书籍推荐
 ---
 
-- [《认知觉醒：开启自我改变的原动力》]()
-- [《认知驱动：做成一件对他人有用的事》]()
-- [《javascript 高级程序设计-第四版》]()
-- [《javascript 权威指南》]()
+- [《认知觉醒：开启自我改变的原动力》](https://wwbbz.lanzouu.com/itA0V3dqwdgj)
+- [《认知驱动：做成一件对他人有用的事》](https://wwbbz.lanzouu.com/ieQ283dqwdjc)
+- [《javascript 高级程序设计-第四版》](https://wwbbz.lanzouu.com/iN4j23dqwh4b)
+- [《javascript 权威指南》](https://wwbbz.lanzouu.com/iUZ8H3dqwgqh)
 - [《你不知道的 javascript 上-中-下卷]()
 - [《javascript 权威指南》第7版（中英对照)](https://js.2019919.xyz/)
 - [《HTTP 权威指南》]()
@@ -717,6 +715,7 @@
 - [《影响现代软件架构的经典论文》](https://github.com/davideuler/architecture.of.internet-product)
 - [计算机电子书免费下载](https://github.com/itdevbooks/pdf)
 - [鸠摩搜书](https://www.jiumodiary.com/)
+- [一单书，发现好书](https://yidanshu.com/)
 - [互联网公司技术架构](https://github.com/davideuler/architecture.of.internet-product)
 - [1000本的计算机经典书籍分享](https://github.com/forthespada/CS-Books)
 - [免费开源MySQL数据库设计大全](https://open.yesapi.cn/list.html)
@@ -887,9 +886,9 @@
 ### 关于网站 :id=author
 
 > - 一个方便你我ta的网站
-> - 一个刚刚入门前端的前端小菜鸟
-> - 欢迎路过的看官们点点收藏
-> - 联系作者请关注【前端摸鱼塘】公众号
+> - 一个刚刚半个切图仔的前端道友
+> - 欢迎路过的道友点点收藏
+> - 日常请关注【前端摸鱼塘】微信公众号
 > - 2020年毕业的物联网工程专业的菜鸟，目前工作是做初级前端，方向是全栈工程师
 
 
