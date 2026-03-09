@@ -287,6 +287,7 @@
 - [微信聊天备份](https://github.com/LC044/WeChatMsg)
 - [高仿喜马拉雅](https://github.com/iDestin/Himalayan-lite)
 - [聊天记录迁移功能](https://github.com/BlueMatthew/WechatExporter)
+- [本地聊天分析实验室](https://chatlab.fun/cn/)
 - [职业考试刷题小程序](https://github.com/kesixin/QuestionWechatApp)
 - 内容持续更新
 
