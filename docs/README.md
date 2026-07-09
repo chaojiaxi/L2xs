@@ -31,6 +31,224 @@
 > 关注微信公众号 **前端摸鱼塘**
 
 
+---
+### 人工智能
+---
+
+<!-- panels:start -->
+
+<!-- div:left-panel -->
+
+- [深度求索DeepSeek](https://chat.deepseek.com/)
+- [chatGPT](https://chat.openai.com/)
+- [chatGPT镜像站点](https://github.com/xx025/carrot)
+- [Cursor](https://www.cursor.com/)
+- [Sora](https://sora.chatgpt.com/)
+- [Gemini](https://gemini.google.com/)
+- [豆包-字节](https://www.doubao.com/chat/)
+- [智谱清言-智谱](https://chatglm.cn/)
+- [文心一言-百度](https://yiyan.baidu.com/)
+- [通义千问-阿里](https://tongyi.aliyun.com/qianwen/?spm=5176.28326591.0.0.40f73da21wNpcG)
+- [通义万相-阿里](https://tongyi.aliyun.com/wanxiang/)
+- [讯飞星火-讯飞](https://xinghuo.xfyun.cn/desk)
+- [腾讯混元大模型-腾讯](https://hunyuan.tencent.com/)
+- [Kimi-月之暗面](https://kimi.moonshot.cn/)
+- [天工AI-昆仑万维](https://www.tiangong.cn/)
+- [元宝-腾讯](https://yuanbao.tencent.com/chat/)
+- [可灵AI](https://klingai.kuaishou.com/)
+- [秘塔AI](https://metaso.cn/)
+- [即梦AI](https://metaso.cn/)
+- [小云雀](https://xyq.jianying.com/home?tab_name=home)
+- [天工AI](https://metaso.cn/)
+- [魔音工坊](https://www.moyin.com/)
+- [coze扣子](https://www.coze.cn)
+- [飞书多维表格](https://base.feishu.cn/)
+- [BuildingAI](https://buildingai.cc/)
+- [哩布哩布AI](https://www.liblib.art/)
+- [OpenNana提示词](https://opennana.com/)
+
+<!-- div:right-panel -->
+
+- [AI PPT](https://www.aippt.cn/)
+- [问小白](https://www.wenxiaobai.com/)
+- [海螺AI](https://hailuoai.com/)
+- [码上飞AI](https://www.codeflying.net/)
+- [闪剪AI](https://app.shanjian.tv/)
+- [stable diffusion](https://stablediffusionweb.com/)
+- [图片生代码](https://www.octopus31.com/code/generate)
+- [midjourney](https://www.midjourney.com/)
+- [AI工具站](https://www.aigcyjs.com/)
+- [AI导航](https://ai.dreamthere.cn/)
+- [AI绘画](https://github.com/hua1995116/awesome-ai-painting)
+- [link AI](https://link-ai.tech/portal)
+- [QChatGPT](https://github.com/RockChinQ/QChatGPT)
+- [ChatGPT-QQ聊天机器人](https://github.com/lss233/chatgpt-mirai-qq-bot)
+- [LangBot机器人](https://github.com/RockChinQ/LangBot)
+- [AstrBot聊天机器人](https://github.com/Soulter/AstrBot)
+- [基于wechaty创建一个自己的ChatGPT机器人](https://github.com/sunshanpeng/wechaty-chatgpt)
+- [基于OpenAI API和itchat实现的微信聊天机器人](https://github.com/zhayujie/chatgpt-on-wechat)
+- [基于 OpenAI GPT-3和Mirai的QQ Bot聊天机器人](https://github.com/Byaidu/QChatBot-GPT)
+- [基于OpenAi ChatGPT + WeChaty 实现的微信机器人](https://github.com/wangrongding/wechat-bot)
+- [智能微秘书](https://github.com/leochen-g/wechat-assistant-pro)
+- [NGCBot | 基于Hook机制的微信机器人](https://github.com/ngc660sec/NGCBot)
+- [ChatGPT Web](https://github.com/Chanzhaoyu/chatgpt-web)
+- [Kirara AI 多模态聊天机器人](https://kirara-docs.app.lss233.com/)
+- 内容持续更新
+
+<!-- panels:end -->
+
+
+---
+### 开源项目合集
+---
+
+<!-- panels:start -->
+
+<!-- div:left-panel -->
+
+- [Vue+SpringBoot+MyBatis音乐网站](https://github.com/Yin-Hongwei/music-website)
+- [mmPlayer在线音乐播放器](https://github.com/maomao1996/Vue-mmPlayer)
+- [铜钟](https://github.com/enzeberg/tonzhon-music)
+- [vue_wzz_cloudMusic高仿网易云音乐](https://github.com/wzz1206414629/NeteaseCloudMusic-Vue)
+- [Node.js API service网易云音乐API](https://github.com/Binaryify/NeteaseCloudMusicApi)
+- [YesPlayMusic 第三方网易云播放器Electron版](https://github.com/qier222/YesPlayMusic)
+- [CRMEB开源商城](https://github.com/crmeb/CRMEB)
+- [newbee-mall 新峰商城](https://github.com/newbee-ltd/newbee-mall)
+- [锤子商城](https://github.com/yucccc/vue-mall)
+- [基于微信服务号平台的点餐系统](https://github.com/sqmax/springboot-project)
+- [前后端分离的外卖 Web App (SPA) 项目](https://github.com/Mintnoii/Vue-MintShop)
+- [前后端分离在线考试系统](https://github.com/YXJ2018/SpringBoot-Vue-OnlineExam)
+- [前后端分离的博客项目项目vueblog](https://github.com/MarkerHub/vueblog)
+- [Kinit一套全部开源的快速开发平台](https://github.com/vvandk/kinit)
+- [微人事人力资源管理系统](https://github.com/lenve/vhr)
+- [学之思考试系统](https://www.mindskip.net:888/)
+- [Kinit开箱即用的中后台](https://github.com/vvandk/kinit)
+- [nodejs+vue匿名聊天室](https://gitee.com/lifeixue/chat-vue)
+- [Z-BlogPHP博客系统](https://github.com/zblogcn/zblogphp)
+- [VuePress知识管理&博客(blog)主题](https://github.com/xugaoyi/vuepress-theme-vdoing)
+- [Aurora 前后端分离博客](https://github.com/linhaojun857/aurora-public)
+- [halo 博客/CMS系统](https://github.com/halo-dev/halo)
+- [vueBlog Vue+Node+MongoDB博客系统](https://github.com/chaohangz/vueBlog)
+- [基于vue3+ts+vite2+element博客网站](https://github.com/biaochenxuying/blog-vue-typescript)
+- [基于SpringBoot Vue 前后端分离博客](https://github.com/X1192176811/blog)
+- [深入学习并实战Spring Boot](https://github.com/xkcoding/spring-boot-demo)
+- [基于 Django 的 Hexo 静态博客管理后台](https://github.com/Qexo/Qexo?tab=readme-ov-file)
+- [基于Spring Boot在线考试系统](https://github.com/lsgwr/spring-boot-online-exam)
+- [基于Nodejs+eggjs+mongodb的DoraCMS内容管理系统](https://github.com/doramart/DoraCMS)
+- [冰激凌内容管理系统](https://github.com/Thecosy/IceCMS)
+- [客户关系管理系统](https://github.com/zchengo/crm)
+- [万岳在线教育PHP](https://github.com/trending/php?since=daily&spoken_language_code=zh)
+- [面试鸭开源项目](https://github.com/liyupi/mianshiya-public)
+- [简历项目](https://github.com/salomonelli/best-resume-ever)
+- [vue3-element-admin](https://github.com/youlaitech/vue3-element-admin)
+- [Vue Admin Better](https://github.com/zxwk1998/vue-admin-better)
+- [快图设计 开源图片编辑器](https://github.com/ikuaitu/vue-fabric-editor)
+- [vue引导页](https://github.com/Mjhuu/vue-intro-step)
+- [Intro.js 产品引导库](https://github.com/usablica/intro.js)
+- [vue年会抽奖](https://github.com/vitozyf/lucky-draw)
+- [vue-monoplasty-slide-verify 验证码插件](https://github.com/monoplasty/vue-monoplasty-slide-verify)
+
+<!-- div:right-panel -->
+
+- [webtorrent 流媒体种子客户端](https://github.com/webtorrent/webtorrent)
+- [Nginx 极简教程](https://github.com/dunwu/nginx-tutorial)
+- [vue 纯前端的拼图人机验证、右滑拼图验证](https://github.com/javaLuo/vue-puzzle-vcode)
+- [Web思维导图](https://github.com/wanglin2/mind-map)
+- [fabric.js和Vue开发图片编辑器](https://github.com/nihaojob/vue-fabric-editor)
+- [RuoYi官方仓库](https://github.com/yangzongzhuan/RuoYi)
+- [phpbrew 切换php版本](https://github.com/phpbrew/phpbrew)
+- [EasyImage 简单图床](https://github.com/icret/EasyImages2.0)
+- [godocms 开源办公套件](https://github.com/godocms/godocms)
+- [dooringx 可视化拖拽低代码平台](https://github.com/H5-Dooring/dooringx)
+- [html2canvas浏览器内截屏库](https://github.com/niklasvh/html2canvas)
+- [awesome-vue](https://github.com/vuejs/awesome-vue)
+- [大前端技术](https://github.com/biaochenxuying/blog)
+- [正则表达式实例搜集](https://github.com/jaywcjlove/regexp-example)
+- [正则表达式的可视化](https://ihateregex.io/)
+- [准确率99.9%的ip地址定位库](https://github.com/zoujingli/ip2region)
+- [简单图床](https://github.com/icret/EasyImages2.0)
+- [隔离食用手册大全](https://github.com/YunYouJun/cook)
+- [程序员做饭指南](https://github.com/Anduin2017/HowToCook)
+- [根据截图生成网页](https://github.com/abi/screenshot-to-code)
+- [省市区县乡镇三级或四级城市数据](https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov)
+- [迅排设计](https://xp.palxp.cn/)
+- [百度地图的大数据可视化库](https://github.com/TalkingData/inmap)
+- [低代码]()
+- [Papermark文件分享平台](https://github.com/mfts/papermark)
+- [undraw-ui Vue3的评论组件](https://github.com/readpage/undraw-ui)
+- [uppy文件上传组件](https://github.com/transloadit/uppy)
+- [数据可视化报表工具](https://github.com/jeecgboot/JimuReport)
+- [自定义的流程图编辑框架](https://github.com/didi/LogicFlow)
+- [vue2单页面应用](https://github.com/bailicangdu/vue2-elm)
+- [中文诗歌古典文集数据库](https://github.com/chinese-poetry/chinese-poetry)
+- [交互审计系统](https://github.com/dushixiang/next-terminal)
+- [抖音Vue](https://github.com/zyronon/douyin)
+- [个人主页，具有流体动画背景过渡效果](https://github.com/SimonAKing/HomePage)
+- [CRMEB开源商城系统Java版](https://github.com/crmeb/crmeb_java)
+- [若依pro](https://github.com/YunaiV/ruoyi-vue-pro)
+- [云音乐歌词获取处理工具](https://github.com/jitwxs/163MusicLyrics)
+- [Vue3+Vite+Element+TS后台管理系统](https://github.com/pure-admin/vue-pure-admin)
+- [vue3-element-admin](https://github.com/youlaitech/vue3-element-admin)
+- 内容持续更新
+
+<!-- panels:end -->
+
+
+
+---
+### python技术
+---
+
+<!-- panels:start -->
+
+<!-- div:left-panel -->
+
+- [python爬取新浪微博用户信息](https://github.com/dataabc/weiboSpider)
+- [有趣的python爬虫例子](https://github.com/shengqiangzhang/examples-of-web-crawlers)
+- [funNLP NLP资源库](https://github.com/fighting41love/funNLP)
+- [AI 写小说](https://github.com/BlinkDL/AI-Writer)
+- [AI绘画资料合集](https://github.com/hua1995116/awesome-ai-painting)
+- [Python3网络爬虫实战](https://github.com/Jack-Cherish/python-spider)
+- [GitHub，解决访问时图裂、加载慢的问题](https://github.com/521xueweihan/GitHub520)
+- [收集整理 GitHub 上高质量、有趣的开源项目](https://github.com/Wechat-ggGitHub/Awesome-GitHub-Repo)
+- [GitHub中文排行榜](https://github.com/GrowingGit/GitHub-Chinese-Top-Charts)
+- [github加速神器](https://github.com/dotnetcore/FastGithub)
+- [开发者边车，github打不开，加速](https://github.com/docmirror/dev-sidecar/releases)
+- [哔哩哔哩-API](https://github.com/SocialSisterYi/bilibili-API-collect)
+- [掘金定时签到任务](https://github.com/hccluck/public_actions)
+- [团子翻译器OCR翻译软件](https://github.com/PantsuDango/Dango-Translator)
+- [新版B站粉丝牌助手](https://github.com/XiaoMiku01/fansMedalHelper)
+- [GitHub有趣、入门级开源项目](https://github.com/521xueweihan/HelloGitHub)
+- [HelloGitHub](https://hellogithub.com/)
+- [Douyin_TikTok_Download_API 开箱即用抖音数据爬取工具](https://github.com/Evil0ctal/Douyin_TikTok_Download_API)
+- [Linux命令大全搜索工具](https://github.com/jaywcjlove/linux-command)
+- [爬取二手房数据](https://www.52pojie.cn/thread-1674991-1-1.html)
+- [python抖音上百万播放量的微信对话视频](https://www.52pojie.cn/thread-1732372-1-1.html)
+
+<!-- div:right-panel -->
+
+- [在线微信聊天生成器](https://www.52pojie.cn/thread-1716903-1-1.html)
+- [各种免费API收集](https://github.com/fangzesheng/free-api)
+- [lxSpider爬虫案例合集](https://github.com/lixi5338619/lxSpider)
+- [文件快递柜-匿名口令分享文本](https://github.com/vastsa/FileCodeBox)
+- [爬虫案例合集](https://github.com/lixi5338619/lxSpider)
+- [基于Streamlink的全自动直播录制工具](https://github.com/auqhjjqdo/LiveRecorder)
+- [抓取抖音等视频图片评论点赞转发等](https://github.com/NanmiCoder/MediaCrawler)
+- [高清仪表盘图标](https://github.com/xushier/HD-Icons)
+- [Video-subtitle-remover硬字幕去除软件](https://github.com/YaoFANGUK/video-subtitle-remover)
+- [EasySpider易采集](https://github.com/NaiboWang/EasySpider)
+- [超星学习通答题姬](https://github.com/SocialSisterYi/CxKitty)
+- [AI克隆声](https://github.com/babysor/MockingBird/tree/main)
+- [微信机器人](https://github.com/lich0821/WeChatRobot)
+- [提取微信聊天记录](https://github.com/LC044/WeChatMsg)
+- [图片去水印](https://github.com/zuruoke/watermark-removal)
+- [人人影视](https://github.com/tgbot-collection/YYeTsBot)
+- [文本编辑器剪视频](https://github.com/mli/autocut)
+- 内容持续更新
+
+<!-- panels:end -->
+
+
 <!-- panels:start -->
 
 <!-- div:left-panel -->
@@ -159,103 +377,6 @@
 
 
 ---
-### 开源项目合集
----
-
-<!-- panels:start -->
-
-<!-- div:left-panel -->
-
-- [Vue+SpringBoot+MyBatis音乐网站](https://github.com/Yin-Hongwei/music-website)
-- [mmPlayer在线音乐播放器](https://github.com/maomao1996/Vue-mmPlayer)
-- [铜钟](https://github.com/enzeberg/tonzhon-music)
-- [vue_wzz_cloudMusic高仿网易云音乐](https://github.com/wzz1206414629/NeteaseCloudMusic-Vue)
-- [Node.js API service网易云音乐API](https://github.com/Binaryify/NeteaseCloudMusicApi)
-- [YesPlayMusic 第三方网易云播放器Electron版](https://github.com/qier222/YesPlayMusic)
-- [CRMEB开源商城](https://github.com/crmeb/CRMEB)
-- [newbee-mall 新峰商城](https://github.com/newbee-ltd/newbee-mall)
-- [锤子商城](https://github.com/yucccc/vue-mall)
-- [基于微信服务号平台的点餐系统](https://github.com/sqmax/springboot-project)
-- [前后端分离的外卖 Web App (SPA) 项目](https://github.com/Mintnoii/Vue-MintShop)
-- [前后端分离在线考试系统](https://github.com/YXJ2018/SpringBoot-Vue-OnlineExam)
-- [前后端分离的博客项目项目vueblog](https://github.com/MarkerHub/vueblog)
-- [Kinit一套全部开源的快速开发平台](https://github.com/vvandk/kinit)
-- [微人事人力资源管理系统](https://github.com/lenve/vhr)
-- [学之思考试系统](https://www.mindskip.net:888/)
-- [Kinit开箱即用的中后台](https://github.com/vvandk/kinit)
-- [nodejs+vue匿名聊天室](https://gitee.com/lifeixue/chat-vue)
-- [Z-BlogPHP博客系统](https://github.com/zblogcn/zblogphp)
-- [VuePress知识管理&博客(blog)主题](https://github.com/xugaoyi/vuepress-theme-vdoing)
-- [Aurora 前后端分离博客](https://github.com/linhaojun857/aurora-public)
-- [halo 博客/CMS系统](https://github.com/halo-dev/halo)
-- [vueBlog Vue+Node+MongoDB博客系统](https://github.com/chaohangz/vueBlog)
-- [基于vue3+ts+vite2+element博客网站](https://github.com/biaochenxuying/blog-vue-typescript)
-- [基于SpringBoot Vue 前后端分离博客](https://github.com/X1192176811/blog)
-- [深入学习并实战Spring Boot](https://github.com/xkcoding/spring-boot-demo)
-- [基于 Django 的 Hexo 静态博客管理后台](https://github.com/Qexo/Qexo?tab=readme-ov-file)
-- [基于Spring Boot在线考试系统](https://github.com/lsgwr/spring-boot-online-exam)
-- [基于Nodejs+eggjs+mongodb的DoraCMS内容管理系统](https://github.com/doramart/DoraCMS)
-- [冰激凌内容管理系统](https://github.com/Thecosy/IceCMS)
-- [客户关系管理系统](https://github.com/zchengo/crm)
-- [万岳在线教育PHP](https://github.com/trending/php?since=daily&spoken_language_code=zh)
-- [面试鸭开源项目](https://github.com/liyupi/mianshiya-public)
-- [简历项目](https://github.com/salomonelli/best-resume-ever)
-- [vue3-element-admin](https://github.com/youlaitech/vue3-element-admin)
-- [Vue Admin Better](https://github.com/zxwk1998/vue-admin-better)
-- [快图设计 开源图片编辑器](https://github.com/ikuaitu/vue-fabric-editor)
-- [vue引导页](https://github.com/Mjhuu/vue-intro-step)
-- [Intro.js 产品引导库](https://github.com/usablica/intro.js)
-- [vue年会抽奖](https://github.com/vitozyf/lucky-draw)
-- [vue-monoplasty-slide-verify 验证码插件](https://github.com/monoplasty/vue-monoplasty-slide-verify)
-
-<!-- div:right-panel -->
-
-- [webtorrent 流媒体种子客户端](https://github.com/webtorrent/webtorrent)
-- [Nginx 极简教程](https://github.com/dunwu/nginx-tutorial)
-- [vue 纯前端的拼图人机验证、右滑拼图验证](https://github.com/javaLuo/vue-puzzle-vcode)
-- [Web思维导图](https://github.com/wanglin2/mind-map)
-- [fabric.js和Vue开发图片编辑器](https://github.com/nihaojob/vue-fabric-editor)
-- [RuoYi官方仓库](https://github.com/yangzongzhuan/RuoYi)
-- [phpbrew 切换php版本](https://github.com/phpbrew/phpbrew)
-- [EasyImage 简单图床](https://github.com/icret/EasyImages2.0)
-- [godocms 开源办公套件](https://github.com/godocms/godocms)
-- [dooringx 可视化拖拽低代码平台](https://github.com/H5-Dooring/dooringx)
-- [html2canvas浏览器内截屏库](https://github.com/niklasvh/html2canvas)
-- [awesome-vue](https://github.com/vuejs/awesome-vue)
-- [大前端技术](https://github.com/biaochenxuying/blog)
-- [正则表达式实例搜集](https://github.com/jaywcjlove/regexp-example)
-- [正则表达式的可视化](https://ihateregex.io/)
-- [准确率99.9%的ip地址定位库](https://github.com/zoujingli/ip2region)
-- [简单图床](https://github.com/icret/EasyImages2.0)
-- [隔离食用手册大全](https://github.com/YunYouJun/cook)
-- [程序员做饭指南](https://github.com/Anduin2017/HowToCook)
-- [根据截图生成网页](https://github.com/abi/screenshot-to-code)
-- [省市区县乡镇三级或四级城市数据](https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov)
-- [迅排设计](https://xp.palxp.cn/)
-- [百度地图的大数据可视化库](https://github.com/TalkingData/inmap)
-- [低代码]()
-- [Papermark文件分享平台](https://github.com/mfts/papermark)
-- [undraw-ui Vue3的评论组件](https://github.com/readpage/undraw-ui)
-- [uppy文件上传组件](https://github.com/transloadit/uppy)
-- [数据可视化报表工具](https://github.com/jeecgboot/JimuReport)
-- [自定义的流程图编辑框架](https://github.com/didi/LogicFlow)
-- [vue2单页面应用](https://github.com/bailicangdu/vue2-elm)
-- [中文诗歌古典文集数据库](https://github.com/chinese-poetry/chinese-poetry)
-- [交互审计系统](https://github.com/dushixiang/next-terminal)
-- [抖音Vue](https://github.com/zyronon/douyin)
-- [个人主页，具有流体动画背景过渡效果](https://github.com/SimonAKing/HomePage)
-- [CRMEB开源商城系统Java版](https://github.com/crmeb/crmeb_java)
-- [若依pro](https://github.com/YunaiV/ruoyi-vue-pro)
-- [云音乐歌词获取处理工具](https://github.com/jitwxs/163MusicLyrics)
-- [Vue3+Vite+Element+TS后台管理系统](https://github.com/pure-admin/vue-pure-admin)
-- [vue3-element-admin](https://github.com/youlaitech/vue3-element-admin)
-- 内容持续更新
-
-<!-- panels:end -->
-
-
-
----
 ### 微信小程序
 ---
 
@@ -289,127 +410,6 @@
 - [聊天记录迁移功能](https://github.com/BlueMatthew/WechatExporter)
 - [本地聊天分析实验室](https://chatlab.fun/cn/)
 - [职业考试刷题小程序](https://github.com/kesixin/QuestionWechatApp)
-- 内容持续更新
-
-<!-- panels:end -->
-
-
-
----
-### 人工智能
----
-
-<!-- panels:start -->
-
-<!-- div:left-panel -->
-
-- [深度求索DeepSeek](https://chat.deepseek.com/)
-- [chatGPT](https://chat.openai.com/)
-- [chatGPT镜像站点](https://github.com/xx025/carrot)
-- [Cursor](https://www.cursor.com/)
-- [Sora](https://sora.chatgpt.com/)
-- [Gemini](https://gemini.google.com/)
-- [智谱清言-智谱](https://chatglm.cn/)
-- [文心一言-百度](https://yiyan.baidu.com/)
-- [豆包-字节](https://www.doubao.com/chat/)
-- [通义千问-阿里](https://tongyi.aliyun.com/qianwen/?spm=5176.28326591.0.0.40f73da21wNpcG)
-- [通义万相-阿里](https://tongyi.aliyun.com/wanxiang/)
-- [讯飞星火-讯飞](https://xinghuo.xfyun.cn/desk)
-- [腾讯混元大模型-腾讯](https://hunyuan.tencent.com/)
-- [Kimi-月之暗面](https://kimi.moonshot.cn/)
-- [天工AI-昆仑万维](https://www.tiangong.cn/)
-- [元宝-腾讯](https://yuanbao.tencent.com/chat/)
-- [可灵AI](https://klingai.kuaishou.com/)
-- [秘塔AI](https://metaso.cn/)
-- [即梦AI](https://metaso.cn/)
-- [天工AI](https://metaso.cn/)
-- [魔音工坊](https://www.moyin.com/)
-- [coze扣子](https://www.coze.cn)
-- [飞书多维表格](https://base.feishu.cn/)
-- [BuildingAI](https://buildingai.cc/)
-- [哩布哩布AI](https://www.liblib.art/)
-- [OpenNana提示词](https://opennana.com/)
-
-<!-- div:right-panel -->
-
-- [AI PPT](https://www.aippt.cn/)
-- [问小白](https://www.wenxiaobai.com/)
-- [海螺AI](https://hailuoai.com/)
-- [码上飞AI](https://www.codeflying.net/)
-- [闪剪AI](https://app.shanjian.tv/)
-- [stable diffusion](https://stablediffusionweb.com/)
-- [图片生代码](https://www.octopus31.com/code/generate)
-- [midjourney](https://www.midjourney.com/)
-- [AI工具站](https://www.aigcyjs.com/)
-- [AI导航](https://ai.dreamthere.cn/)
-- [AI绘画](https://github.com/hua1995116/awesome-ai-painting)
-- [link AI](https://link-ai.tech/portal)
-- [QChatGPT](https://github.com/RockChinQ/QChatGPT)
-- [ChatGPT-QQ聊天机器人](https://github.com/lss233/chatgpt-mirai-qq-bot)
-- [LangBot机器人](https://github.com/RockChinQ/LangBot)
-- [AstrBot聊天机器人](https://github.com/Soulter/AstrBot)
-- [基于wechaty创建一个自己的ChatGPT机器人](https://github.com/sunshanpeng/wechaty-chatgpt)
-- [基于OpenAI API和itchat实现的微信聊天机器人](https://github.com/zhayujie/chatgpt-on-wechat)
-- [基于 OpenAI GPT-3和Mirai的QQ Bot聊天机器人](https://github.com/Byaidu/QChatBot-GPT)
-- [基于OpenAi ChatGPT + WeChaty 实现的微信机器人](https://github.com/wangrongding/wechat-bot)
-- [智能微秘书](https://github.com/leochen-g/wechat-assistant-pro)
-- [NGCBot | 基于Hook机制的微信机器人](https://github.com/ngc660sec/NGCBot)
-- [ChatGPT Web](https://github.com/Chanzhaoyu/chatgpt-web)
-- [Kirara AI 多模态聊天机器人](https://kirara-docs.app.lss233.com/)
-- 内容持续更新
-
-<!-- panels:end -->
-
-
----
-### python技术
----
-
-<!-- panels:start -->
-
-<!-- div:left-panel -->
-
-- [python爬取新浪微博用户信息](https://github.com/dataabc/weiboSpider)
-- [有趣的python爬虫例子](https://github.com/shengqiangzhang/examples-of-web-crawlers)
-- [funNLP NLP资源库](https://github.com/fighting41love/funNLP)
-- [AI 写小说](https://github.com/BlinkDL/AI-Writer)
-- [AI绘画资料合集](https://github.com/hua1995116/awesome-ai-painting)
-- [Python3网络爬虫实战](https://github.com/Jack-Cherish/python-spider)
-- [GitHub，解决访问时图裂、加载慢的问题](https://github.com/521xueweihan/GitHub520)
-- [收集整理 GitHub 上高质量、有趣的开源项目](https://github.com/Wechat-ggGitHub/Awesome-GitHub-Repo)
-- [GitHub中文排行榜](https://github.com/GrowingGit/GitHub-Chinese-Top-Charts)
-- [github加速神器](https://github.com/dotnetcore/FastGithub)
-- [开发者边车，github打不开，加速](https://github.com/docmirror/dev-sidecar/releases)
-- [哔哩哔哩-API](https://github.com/SocialSisterYi/bilibili-API-collect)
-- [掘金定时签到任务](https://github.com/hccluck/public_actions)
-- [团子翻译器OCR翻译软件](https://github.com/PantsuDango/Dango-Translator)
-- [新版B站粉丝牌助手](https://github.com/XiaoMiku01/fansMedalHelper)
-- [GitHub有趣、入门级开源项目](https://github.com/521xueweihan/HelloGitHub)
-- [HelloGitHub](https://hellogithub.com/)
-- [Douyin_TikTok_Download_API 开箱即用抖音数据爬取工具](https://github.com/Evil0ctal/Douyin_TikTok_Download_API)
-- [Linux命令大全搜索工具](https://github.com/jaywcjlove/linux-command)
-- [爬取二手房数据](https://www.52pojie.cn/thread-1674991-1-1.html)
-- [python抖音上百万播放量的微信对话视频](https://www.52pojie.cn/thread-1732372-1-1.html)
-
-<!-- div:right-panel -->
-
-- [在线微信聊天生成器](https://www.52pojie.cn/thread-1716903-1-1.html)
-- [各种免费API收集](https://github.com/fangzesheng/free-api)
-- [lxSpider爬虫案例合集](https://github.com/lixi5338619/lxSpider)
-- [文件快递柜-匿名口令分享文本](https://github.com/vastsa/FileCodeBox)
-- [爬虫案例合集](https://github.com/lixi5338619/lxSpider)
-- [基于Streamlink的全自动直播录制工具](https://github.com/auqhjjqdo/LiveRecorder)
-- [抓取抖音等视频图片评论点赞转发等](https://github.com/NanmiCoder/MediaCrawler)
-- [高清仪表盘图标](https://github.com/xushier/HD-Icons)
-- [Video-subtitle-remover硬字幕去除软件](https://github.com/YaoFANGUK/video-subtitle-remover)
-- [EasySpider易采集](https://github.com/NaiboWang/EasySpider)
-- [超星学习通答题姬](https://github.com/SocialSisterYi/CxKitty)
-- [AI克隆声](https://github.com/babysor/MockingBird/tree/main)
-- [微信机器人](https://github.com/lich0821/WeChatRobot)
-- [提取微信聊天记录](https://github.com/LC044/WeChatMsg)
-- [图片去水印](https://github.com/zuruoke/watermark-removal)
-- [人人影视](https://github.com/tgbot-collection/YYeTsBot)
-- [文本编辑器剪视频](https://github.com/mli/autocut)
 - 内容持续更新
 
 <!-- panels:end -->
