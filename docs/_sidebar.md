@@ -1,7 +1,7 @@
 <!--
  * @Author: your name
  * @Date: 2021-12-09 20:03:50
- * @LastEditTime: 2025-12-16 09:44:54
+ * @LastEditTime: 2026-07-09 10:02:29
  * @LastEditors: llxs
  * @Description: 打开koroFileHeader查看配置 进行设置: https://github.com/OBKoro1/koro1FileHeader/wiki/%E9%85%8D%E7%BD%AE
  * @FilePath: /docsify/_sidebar.md
@@ -12,6 +12,7 @@
 - [**软件工具**](blog/Solfware/README)
 - [**网站推荐**](blog/Website/README)
 - [**知识科普**](blog/Knowledge/README)
+- [**微信文章**](blog/WeChat/README)
 - [**HTTP**](blog/Http/README)
 - [**CSS**](blog/CSS/README)
 - [**JavaScript**](blog/JavaScript/README)
