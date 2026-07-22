@@ -474,6 +474,7 @@
 - [雷电模拟器]()
 - [桌面数字时钟]()
 - [PPT演讲倒计时]()
+- [VPet-Simulator 虚拟桌宠模拟器](https://github.com/LorisYounger/VPet)
 - 内容持续更新
 
 <!-- panels:end -->
