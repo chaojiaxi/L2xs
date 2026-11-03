@@ -1,7 +1,7 @@
 <!--
  * @Author: your name
  * @Date: 2021-12-09 19:59:53
- * @LastEditTime: 2025-12-16 09:49:02
+ * @LastEditTime: 2026-11-03 10:31:30
  * @LastEditors: llxs
  * @Description: 打开koroFileHeader查看配置 进行设置: https://github.com/OBKoro1/koro1FileHeader/wiki/%E9%85%8D%E7%BD%AE
  * @FilePath: /docsify/blog/README.md
@@ -378,6 +378,9 @@
 
 <!-- div:left-panel -->
 
+-[miniserve 极简的共享文件HTTP服务器](https://github.com/svenstaro/miniserve)
+- [tendedero macOS截图整理工具](https://github.com/alejandrobujan/tendedero)
+- [Filee转换格式工具](https://github.com/KnifeLemon/Filee/blob/main/README.zh-CN.md)
 - [Max搶票機器人]()
 - [360极速浏览器X_21.0.1120.0绿色版](https://www.52pojie.cn/thread-1659087-1-1.html)
 - [PDF 电子骑缝盖章工具3.15](https://www.52pojie.cn/thread-1645401-1-1.html)

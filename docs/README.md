@@ -15,10 +15,10 @@
 </p>
 
 <p align="center">
-  <h2 align="center">知识无价，产物有价</h2>
-  <h2 align="center">与其依赖别人，不如先靠自己。</h2>
-  <h2 align="center">遇到问题要学会解决，99%在互联网上都已给出答案...</h2>
-  <h2 align="center">学习，思考，输出...方能不断进步</h2>
+  <h2 align="center">知识无界，产品有价。</h2>
+  <h2 align="center">求人不如求己，遇事先向内求。</h2>
+  <h2 align="center">别怕问题难，网上基本都有解法。</h2>
+  <h2 align="center">学而思，思而行，行者方致远。</h2>
 </p>
 
 
@@ -27,7 +27,7 @@
 ---
 
 > [!note]
-> 本网站取名 **前端摸鱼塘**，主要是为了方便自己学习，分享自己收集的githua资源、软件、网站等。
+> 本网站取名 **前端摸鱼塘**，主要是为了方便自己学习，分享自己收集的githua资源、软件、网站推荐等。
 > 关注微信公众号 **前端摸鱼塘**，获取更多学习资源。
 
 
@@ -130,6 +130,15 @@
 
 
 ---
+### AI相关项目
+---
+
+- [VoiceStudio支持646种语言的声音克隆](https://github.com/debpalash/VoiceStudio/blob/main/docs/readme/README_CN.md)
+- [收录最全、更新最快的技能Skills商店](https://skill.miyucaicai.cn/)
+- [reverse-skill逆向/渗透/安全技能路由包](https://github.com/zhaoxuya520/reverse-skill/blob/main/README_zh.md)
+
+
+---
 ### 开源项目合集
 ---
 
@@ -224,6 +233,22 @@
 
 <!-- panels:end -->
 
+
+---
+### 低代码
+---
+
+- [visual-drag-demo开源的低代码平台](https://github.com/woai3c/visual-drag-demo)。
+- [mometa面向开发者的代码可视设计](https://github.com/imcuttle/mometa)
+- [blocks低代码页面构建器](https://github.com/blocks/blocks)
+- [imove流程可视化的JavaScript工具库](https://github.com/ykfe/imove)
+- [builde网页上进行编辑就能快速制作一个网页](https://github.com/BuilderIO/builder)
+- [sparrow功能强大的场景化低代码搭建工作台](https://github.com/sparrow-js/sparrow)
+- [luban-h5基于Vue2.0开发的快速生成页面的平台](https://github.com/ly525/luban-h5)
+- [visual-drag-demo](https://github.com/woai3c/visual-drag-demo) 
+- [ramiko](https://github.com/fantasticit/ramiko) 
+- [lz-h5-edit](https://github.com/lzuntalented/lz-h5-edit)
+- [vite-vue3-lowcode](https://github.com/buqiyuan/vite-vue3-lowcode)
 
 
 ---
@@ -463,6 +488,7 @@
 - [Vue Devtools](https://chrome.zzzmh.cn/info/nhdogjmejiglipccpnnnanhbledajbpd)
 - [哔哩哔哩助手_bilibili](https://chrome.zzzmh.cn/info/kpbnombpnpcffllnianjibmpadjolanh)
 - [Github 加速器](https://chrome.zzzmh.cn/info/mfnkflidjnladnkldfonnaicljppahpg)
+- [赛博朋克风格的元素周期表](https://seanwong17.github.io/Future-Style-Periodic-Table/)
 
 <!-- div:right-panel -->
 
@@ -730,6 +756,7 @@
 ### 书籍推荐
 ---
 
+- [高性价比人生指南](https://github.com/eternity4719/HowToLiveBetter)
 - [《认知觉醒：开启自我改变的原动力》](https://wwbbz.lanzouu.com/itA0V3dqwdgj)
 - [《认知驱动：做成一件对他人有用的事》](https://wwbbz.lanzouu.com/ieQ283dqwdjc)
 - [《javascript 高级程序设计-第四版》](https://wwbbz.lanzouu.com/iN4j23dqwh4b)
@@ -751,6 +778,7 @@
 - [互联网公司技术架构](https://github.com/davideuler/architecture.of.internet-product)
 - [1000本的计算机经典书籍分享](https://github.com/forthespada/CS-Books)
 - [免费开源MySQL数据库设计大全](https://open.yesapi.cn/list.html)
+- [Docker从入门到实践](https://github.com/yeasy/docker_practice)
 - 内容持续更新
 
 <!-- div:right-panel -->
