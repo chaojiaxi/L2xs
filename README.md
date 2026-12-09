@@ -50,7 +50,7 @@
 - [Gemini Google](https://gemini.google.com/)
 - [Claude Anthropic](https://cla.claude.ai/)
 - [Grok xAI](https://www.grok.ai/)
-- [Stable diffusion](https://stablediffusionweb.com/)
+- [Stable diffusion](https://yeri.ai/)
 - [Midjourney](https://www.midjourney.com/)
 - [Llama3 Meta](https://llama.meta.com/)
 - [Runway](https://runwayml.com/)
